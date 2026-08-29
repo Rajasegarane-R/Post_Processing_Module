@@ -19,7 +19,7 @@ module Post_Processing_Module
 
 export Post_Processing , Final_Result
 
-using FFTA, DSP
+using FFTW, DSP
 using Polynomials , NoiseRobustDifferentiation
 
 #  Analytical Signal Function

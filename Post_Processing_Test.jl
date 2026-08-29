@@ -1,5 +1,5 @@
 include("Post_Processing_Module.jl")
-using FFTA
+using FFTW
 using GLMakie , LaTeXStrings 
 using Distributions
 using .Post_Processing_Module
